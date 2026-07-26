@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nexus — Build What's Next</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="logo">NX<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#how">How It Works</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="btn btn-sm">Get Started</a>
+      <button class="hamburger" id="hamburger">&#9776;</button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#features">Features</a>
+      <a href="#how">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+      <a href="#contact" class="btn btn-sm">Get Started</a>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-bg">
+      <div class="orb orb1"></div>
+      <div class="orb orb2"></div>
+      <div class="grid-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <span class="badge">✦ Now in Public Beta</span>
+      <h1>Build What's<br/><span class="gradient-text">Next.</span></h1>
+      <p class="hero-sub">The modern platform for teams that move fast. Ship products, scale infrastructure, and own your growth — all from one place.</p>
+      <div class="hero-cta">
+        <a href="#contact" class="btn btn-primary">Start Free Trial</a>
+        <a href="#how" class="btn btn-ghost">See How It Works →</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><span>12K+</span><p>Companies</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>99.9%</span><p>Uptime SLA</p></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span>4.9★</span><p>Rating</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOGOS -->
+  <section class="logos">
+    <p class="logos-label">Trusted by teams at</p>
+    <div class="logo-track">
+      <div class="logo-list">
+        <span>Stripe</span><span>Notion</span><span>Vercel</span><span>Linear</span><span>Figma</span><span>Supabase</span><span>Stripe</span><span>Notion</span><span>Vercel</span><span>Linear</span><span>Figma</span><span>Supabase</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="features" id="features">
+    <div class="section-label">Features</div>
+    <h2>Everything you need<br/>to <span class="gradient-text">scale faster</span></h2>
+    <div class="features-grid">
+      <div class="feature-card card-large">
+        <div class="feature-icon">⚡</div>
+        <h3>Lightning Deploy</h3>
+        <p>Push code and go live in seconds. Zero-config deployments with automatic rollbacks and instant preview environments.</p>
+        <div class="feature-tag">CI/CD</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🔒</div>
+        <h3>Enterprise Security</h3>
+        <p>SOC 2 Type II certified. End-to-end encryption, SSO, audit logs, and granular permissions baked in.</p>
+        <div class="feature-tag">Security</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">📊</div>
+        <h3>Real-Time Analytics</h3>
+        <p>Live dashboards and deep observability across your entire stack — no third-party tools needed.</p>
+        <div class="feature-tag">Analytics</div>
+      </div>
+      <div class="feature-card card-wide">
+        <div class="feature-icon">🌐</div>
+        <h3>Global Edge Network</h3>
+        <p>Serve your users from 40+ edge locations worldwide. Sub-100ms response times, guaranteed.</p>
+        <div class="feature-tag">Infrastructure</div>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon">🤝</div>
+        <h3>Team Collaboration</h3>
+        <p>Shared workspaces, inline comments, branching environments — built for async-first teams.</p>
+        <div class="feature-tag">Teams</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="how" id="how">
+    <div class="section-label">How It Works</div>
+    <h2>Up and running<br/>in <span class="gradient-text">3 steps</span></h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">01</div>
+        <div class="step-content">
+          <h3>Connect Your Repo</h3>
+          <p>Link GitHub, GitLab, or Bitbucket in one click. We automatically detect your framework and configure your pipeline.</p>
+        </div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step">
+        <div class="step-num">02</div>
+        <div class="step-content">
+          <h3>Configure & Preview</h3>
+          <p>Set env variables, custom domains, and scaling rules. Every push gets an instant preview URL shared with your team.</p>
+        </div>
+      </div>
+      <div class="step-line"></div>
+      <div class="step">
+        <div class="step-num">03</div>
+        <div class="step-content">
+          <h3>Ship & Scale</h3>
+          <p>Deploy to production with one command. Autoscaling handles traffic spikes while you focus on what matters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="pricing" id="pricing">
+    <div class="section-label">Pricing</div>
+    <h2>Simple, <span class="gradient-text">honest</span> pricing</h2>
+    <div class="pricing-grid">
+      <div class="pricing-card">
+        <div class="plan-name">Starter</div>
+        <div class="plan-price">$27<span>/mo</span></div>
+        <p class="plan-desc">Perfect for side projects and small teams getting started.</p>
+        <ul class="plan-features">
+          <li>✓ 3 projects</li>
+          <li>✓ 100GB bandwidth</li>
+          <li>✓ Community support</li>
+          <li>✓ Basic analytics</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Get Started Free</a>
+      </div>
+      <div class="pricing-card featured">
+        <div class="plan-badge">Most Popular</div>
+        <div class="plan-name">Pro</div>
+        <div class="plan-price">$117<span>/mo</span></div>
+        <p class="plan-desc">For growing teams that need power and flexibility.</p>
+        <ul class="plan-features">
+          <li>✓ Unlimited projects</li>
+          <li>✓ 1TB bandwidth</li>
+          <li>✓ Priority support</li>
+          <li>✓ Advanced analytics</li>
+          <li>✓ Custom domains</li>
+          <li>✓ Team collaboration</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Start Pro Trial</a>
+      </div>
+      <div class="pricing-card">
+        <div class="plan-name">Enterprise</div>
+        <div class="plan-price">Custom</div>
+        <p class="plan-desc">Dedicated infrastructure, SLAs, and compliance for large orgs.</p>
+        <ul class="plan-features">
+          <li>✓ Unlimited everything</li>
+          <li>✓ SSO & SAML</li>
+          <li>✓ 24/7 dedicated support</li>
+          <li>✓ SOC 2 compliance</li>
+          <li>✓ Custom contracts</li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Contact Sales</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section" id="contact">
+    <div class="cta-inner">
+      <div class="orb orb3"></div>
+      <h2>Ready to build<br/><span class="gradient-text">what's next?</span></h2>
+      <p>Join 12,000+ companies already on Nexus. No credit card required.</p>
+      <form class="cta-form" onsubmit="handleSubmit(event)">
+        <input type="email" placeholder="Enter your work email" required />
+        <button type="submit" class="btn btn-primary">Get Early Access</button>
+      </form>
+      <p class="form-note">Free 60-day trial · No credit card · Cancel anytime</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">NX<span>.</span></a>
+        <p>Build what's next — faster, together.</p>
+      </div>
+      <div class="footer-links">
+        <div>
+          <h4>Product</h4>
+          <a href="#">Features</a>
+          <a href="#">Pricing</a>
+          <a href="#">Changelog</a>
+          <a href="#">Roadmap</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Blog</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Privacy</a>
+          <a href="#">Terms</a>
+          <a href="#">Security</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Nexus Inc. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#">Twitter</a>
+        <a href="#">GitHub</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
